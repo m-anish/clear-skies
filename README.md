@@ -28,6 +28,11 @@ Each month a new edition is published covering the best objects, planets, moon f
 | December 2026 | `data-december-2026.js` |
 | January 2027 | `data-january-2027.js` |
 | February 2027 | `data-february-2027.js` |
+| March 2027 | `data-march-2027.js` |
+| April 2027 | `data-april-2027.js` |
+| May 2027 | `data-may-2027.js` |
+| June 2027 | `data-june-2027.js` |
+| July 2027 | `data-july-2027.js` |
 
 ## For contributors / AI agents
 

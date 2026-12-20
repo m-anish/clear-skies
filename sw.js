@@ -1,4 +1,4 @@
-const CACHE = 'clear-skies-v16';
+const CACHE = 'clear-skies-v17';
 // note: app.js was missing from the precache below — it relied on runtime
 // caching, which a cache-version swap wiped, breaking offline load.
 

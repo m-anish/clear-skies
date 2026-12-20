@@ -167,6 +167,7 @@ window.SKY_OBJECTS_DB = [
   { id: 'ngc6826', name: 'NGC 6826 — Blinking Planetary',   cat: 'NGC', type: 'Planetary nebula · Cygnus' },
   { id: 'ngc7662', name: 'NGC 7662 — Blue Snowball',        cat: 'NGC', type: 'Planetary nebula · Andromeda' },
   { id: 'ngc7789', name: 'NGC 7789 — Caroline\'s Rose',     cat: 'NGC', type: 'Open cluster · Cassiopeia' },
+  { id: 'ngc6210', name: 'NGC 6210 — Turtle Nebula',       cat: 'NGC', type: 'Planetary nebula · Hercules' },
 
   // ── BRIGHT STARS ──────────────────────────────────────────────────────────
   { id: 'sirius',    name: 'Sirius — α Canis Majoris',   cat: 'Bright Star', type: 'Star · mag −1.46 · blue-white · Canis Major' },
@@ -209,5 +210,7 @@ window.SKY_OBJECTS_DB = [
   { id: 'almach',    name: 'Almach — γ Andromedae',        cat: 'Double Star', type: 'Gold+blue pair · Andromeda · sep 10″' },
   { id: 'sigma_ori', name: 'Sigma Orionis',                cat: 'Double Star', type: 'Multiple star · Orion · sep 13″/41″' },
   { id: 'iota_cnc',  name: 'Iota Cancri',                  cat: 'Double Star', type: 'Gold+white pair · Cancer · sep 30″' },
+  { id: 'cor_caroli', name: 'Cor Caroli — α Canum Venaticorum', cat: 'Double Star', type: 'White pair · Canes Venatici · sep 19″' },
+  { id: 'eps_boo',   name: 'Izar — ε Boötis',               cat: 'Double Star', type: 'Orange+blue-green pair · Boötes · sep 2.9″' },
 
 ]; // end SKY_OBJECTS_DB
