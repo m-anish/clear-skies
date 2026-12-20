@@ -206,5 +206,8 @@ window.SKY_OBJECTS_DB = [
   { id: 'nu_dra',    name: 'Nu Draconis — Kuma',           cat: 'Double Star', type: 'Easy white pair · Draco · sep 62″' },
   { id: 'beta_sco',  name: 'Graffias — β Scorpii',         cat: 'Double Star', type: 'Blue-white pair · Scorpius · sep 13″' },
   { id: '61_cyg',    name: '61 Cygni',                     cat: 'Double Star', type: 'Nearby orange pair · Cygnus · sep 29″' },
+  { id: 'almach',    name: 'Almach — γ Andromedae',        cat: 'Double Star', type: 'Gold+blue pair · Andromeda · sep 10″' },
+  { id: 'sigma_ori', name: 'Sigma Orionis',                cat: 'Double Star', type: 'Multiple star · Orion · sep 13″/41″' },
+  { id: 'iota_cnc',  name: 'Iota Cancri',                  cat: 'Double Star', type: 'Gold+white pair · Cancer · sep 30″' },
 
 ]; // end SKY_OBJECTS_DB
