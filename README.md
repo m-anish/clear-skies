@@ -22,6 +22,7 @@ Each month a new edition is published covering the best objects, planets, moon f
 | June 2026 | `data-june-2026.js` |
 | July 2026 | `data-july-2026.js` |
 | August 2026 | `data-august-2026.js` |
+| September 2026 | `data-september-2026.js` |
 | October 2026 | `data-october-2026.js` |
 | November 2026 | `data-november-2026.js` |
 | December 2026 | `data-december-2026.js` |
